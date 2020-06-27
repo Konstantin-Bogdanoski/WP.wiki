@@ -11,7 +11,7 @@ REST Controllers - **Completed**
 
 ***
 ## Laboratory Exercise 3
-ReactJS - **COMPLETED**
+ReactJS - **Completed**
 
 To try out the ReactJS module, just comment the **LoginFilter** 
 ***
